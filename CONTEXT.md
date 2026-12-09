@@ -4,7 +4,7 @@ Resumen de las sesiones de arranque (hechas con Claude Code) para que cualquier 
 
 ## La idea
 
-Landing page tipo "una sola propiedad" para promocionar **Punta Peñasco #154**, casa nueva premium en la Privada Punta Peñasco, Lomas Punta del Este, León, Gto. El promotor es Gibran. Única meta de conversión: que el visitante agende una visita (WhatsApp 477 406 4268 + formulario). Precio publicado: $4,500,000 MXN.
+Landing page tipo "una sola propiedad" para promocionar **Punta Peñasco #154**, casa nueva premium en la Privada Punta Peñasco, Lomas Punta del Este, León, Gto. El promotor es Gibran. Única meta de conversión: que el visitante agende una visita (WhatsApp 477 406 4268 + formulario). Precio publicado: $4,470,000 MXN.
 
 ## Estado del diseño — IMPORTANTE
 
@@ -34,7 +34,7 @@ Regla clave aprendida en revisión: el panel de vidrio NO va encima de la foto d
 - Terreno 171.25 m² · construcción total 148.10 m² (117.50 habitacional + 30.60 cochera/terraza) · 1 nivel · nueva.
 - Programa: recibidor, sala, comedor, cocina-desayunador con alacena, estudio, 2 recámaras (principal con vestidor y baño), 3 baños completos, terraza, cuarto de lavado, jardín interior, cochera techada 2 autos.
 - Equipamiento: SAPAL y CFE, tanque hidroneumático, cisterna, bomba sumergible, boiler eléctrico, parrilla, campana, horno de gas.
-- Precio: $4,500,000 MXN. WhatsApp: 52 477 406 4268.
+- Precio: $4,470,000 MXN. WhatsApp: 52 477 406 4268.
 - Fotos: 11 en `img/` (WebP, optimizadas desde el issue #1 del repo). Hero = fachada al atardecer.
 
 ## Checklist de estado
